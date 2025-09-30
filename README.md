@@ -1,9 +1,9 @@
-✈️ Sistema de Gerenciamento de Voos
+## ✈️ Sistema de Gerenciamento de Voos ##
+
 
 Este projeto é um sistema em linguagem C que simula o gerenciamento de voos em uma companhia aérea fictícia chamada "Voe Sempre, Voe Feliz".
-O sistema roda em console interativo, permitindo a inclusão, alteração, exclusão e pesquisa de voos, com interface de menus estilizados em cores ANSI.
 
-🚀 Funcionalidades
+## 🚀 Funcionalidades
 
 Incluir voo → Cadastro de um novo voo (código, origem, destino e até 5 escalas).
 
@@ -21,7 +21,7 @@ Mostrar todos os voos cadastrados → Lista detalhada de todos os voos armazenad
 
 Sair do sistema → Finaliza a execução do programa.
 
-🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias utilizadas
 
 Linguagem C
 
@@ -33,7 +33,7 @@ Estruturas de dados (struct) para manipulação dos voos
 
 Funções e modularização para organização do código
 
-📂 Estrutura de Dados
+## 📂 Estrutura de Dados
 
 Cada voo é armazenado em uma estrutura struct Voo, contendo:
 
@@ -47,25 +47,9 @@ Número de escalas (máx. 5)
 
 Lista de cidades de escala
 
-🎮 Interface
 
-O sistema conta com um menu interativo no terminal, exibindo opções numeradas e coloridas:
 
-+------------------------------------------------------------------+
-|               bem vindo ao VOE SEMPRE, VOE FELIZ                 |
-+------------------------------------------------------------------+
-| (1) -> Incluir voo                                               |
-| (2) -> Alterar voo                                               |
-| (3) -> Apagar voo                                                |
-| (4) -> Pesquisar voos por cidade de origem                       |
-| (5) -> Pesquisar menor voo entre cidades                         |
-| (6) -> Pesquisar todos os voos entre cidades                     |
-| (7) -> Mostrar todos os voos                                     |
-+------------------------------------------------------------------+
-| (8) -> Sair do sistema                                           |
-+------------------------------------------------------------------+
-
-🎯 Objetivo
+## 🎯 Objetivo
 
 Este projeto foi desenvolvido com foco em:
 
